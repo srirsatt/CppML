@@ -7,7 +7,7 @@
 #include <stdio.h>
 
 __global__ void hello() {
-    printf("Hello from " + threadIdx.x " @ block " + blockIdx.x " \n"); // threadIdx.x -> thread id, blockIdx.x -> block id
+    printf("Hello from " + threadIdx.x + " @ block " + blockIdx.x + " \n"); // threadIdx.x -> thread id, blockIdx.x -> block id
 }
 
 int main() {
